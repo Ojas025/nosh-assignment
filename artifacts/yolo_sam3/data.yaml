@@ -1,0 +1,5 @@
+names:
+  0: egg
+path: /home/ojas/repos/nosh-assignment/artifacts/yolo_sam3
+train: train
+val: val
