@@ -25,6 +25,8 @@ These are distinct mid-video frames from the final native-FPS tracking output.
 
 Full output: [Google Drive video folder](https://drive.google.com/drive/folders/11YepJxjXcjuLsn58WW-g9V1QNFql7jRJ?usp=sharing)
 
+Qualitative segmentation analysis: [QUALITATIVE_EVALUATION.md](docs/QUALITATIVE_EVALUATION.md)
+
 ## Repository layout
 
 ```text

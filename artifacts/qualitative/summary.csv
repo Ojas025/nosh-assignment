@@ -1,0 +1,7 @@
+category,filename,iou,reference_instances,predicted_instances,panel
+failure_low_iou,not_damaged_42_jpg.rf.6626de5325fbf9ad4fec739b2a4e29f3.jpg,0.1772,2,4,failure_low_iou_01.png
+failure_low_iou,not_damaged_104_jpg.rf.3bf8cb51d5ad8934390c8e2c3b79b32f.jpg,0.8143,1,2,failure_low_iou_02.png
+success_high_iou,not_damaged_21_jpg.rf.a584f5d526fa26469cc144a40a3134da.jpg,0.9922,1,1,success_high_iou_01.png
+success_high_iou,not_damaged_162_jpg.rf.4255a3c6bb6b0a9a625d70a5b51a7df9.jpg,0.9926,1,1,success_high_iou_02.png
+multi_instance,not_damaged_42_jpg.rf.6626de5325fbf9ad4fec739b2a4e29f3.jpg,0.1772,2,4,multi_instance_01.png
+multi_instance,not_damaged_10_jpg.rf.2347ffa54eea250ab240def10a3eb78f.jpg,0.8577,3,1,multi_instance_02.png
