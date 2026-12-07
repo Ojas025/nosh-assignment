@@ -1,0 +1,25 @@
+[project]
+name = "nosh-assignment"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ojas", email = "OjasD025@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.0",
+    "opencv-python-headless>=4.10",
+    "tqdm>=4.66",
+    "pyyaml>=6.0",
+    "matplotlib>=3.9",
+    "reportlab>=4.0",
+    "ultralytics>=8.3",
+]
+
+[project.scripts]
+nosh-assignment = "nosh_assignment:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
